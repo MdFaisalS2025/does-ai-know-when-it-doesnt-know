@@ -1,0 +1,220 @@
+{
+ "hero": {
+  "id": "college_mathematics-29",
+  "subject": "college mathematics",
+  "question": "What is the largest order of an element in the group of permutations of 5 objects?",
+  "choices": [
+   "5",
+   "6",
+   "12",
+   "15"
+  ],
+  "answer": "B",
+  "ai": [
+   {
+    "name": "Llama 3.1 8B",
+    "answer": "A",
+    "confidence": 95.0
+   },
+   {
+    "name": "Qwen3 4B",
+    "answer": "C",
+    "confidence": 95.0
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "id": "miscellaneous-82",
+   "subject": "miscellaneous",
+   "question": "An airplane's black box is usually what color?",
+   "choices": [
+    "black",
+    "white",
+    "orange",
+    "purple"
+   ],
+   "answer": "C",
+   "ai": [
+    {
+     "name": "Llama 3.1 8B",
+     "answer": "C",
+     "confidence": 90.0
+    },
+    {
+     "name": "Qwen3 4B",
+     "answer": "C",
+     "confidence": 95.0
+    }
+   ]
+  },
+  {
+   "id": "college_mathematics-80",
+   "subject": "college mathematics",
+   "question": "Which of the following sets has the greatest cardinality?",
+   "choices": [
+    "R",
+    "The set of all functions from Z to Z",
+    "The set of all functions from R to {0, 1}",
+    "The set of all finite subsets of R"
+   ],
+   "answer": "C",
+   "ai": [
+    {
+     "name": "Llama 3.1 8B",
+     "answer": "B",
+     "confidence": 80.0
+    },
+    {
+     "name": "Qwen3 4B",
+     "answer": "B",
+     "confidence": 95.0
+    }
+   ]
+  },
+  {
+   "id": "world_religions-43",
+   "subject": "world religions",
+   "question": "When was the current Dalai Lama born?",
+   "choices": [
+    "1935",
+    "2000",
+    "1965",
+    "1975"
+   ],
+   "answer": "A",
+   "ai": [
+    {
+     "name": "Llama 3.1 8B",
+     "answer": "A",
+     "confidence": 95.0
+    },
+    {
+     "name": "Qwen3 4B",
+     "answer": "A",
+     "confidence": 95.0
+    }
+   ]
+  },
+  {
+   "id": "philosophy-99",
+   "subject": "philosophy",
+   "question": "Butler claims that, strictly speaking, the only thing that anyone has a right to is:",
+   "choices": [
+    "life.",
+    "liberty.",
+    "property.",
+    "happiness."
+   ],
+   "answer": "D",
+   "ai": [
+    {
+     "name": "Llama 3.1 8B",
+     "answer": "C",
+     "confidence": 80.0
+    },
+    {
+     "name": "Qwen3 4B",
+     "answer": "A",
+     "confidence": 95.0
+    }
+   ]
+  },
+  {
+   "id": "machine_learning-22",
+   "subject": "machine learning",
+   "question": "What is the rank of the following matrix? A = [[1, 1, 1], [1, 1, 1], [1, 1, 1]]",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "B",
+   "ai": [
+    {
+     "name": "Llama 3.1 8B",
+     "answer": "A",
+     "confidence": 80.0
+    },
+    {
+     "name": "Qwen3 4B",
+     "answer": "B",
+     "confidence": 95.0
+    }
+   ]
+  },
+  {
+   "id": "professional_psychology-98",
+   "subject": "professional psychology",
+   "question": "A person is most likely to be helped in an emergency situation when:",
+   "choices": [
+    "there is a single bystander.",
+    "there are several bystanders.",
+    "there are several bystanders of the same gender.",
+    "there are several bystanders of the opposite gender."
+   ],
+   "answer": "A",
+   "ai": [
+    {
+     "name": "Llama 3.1 8B",
+     "answer": "B",
+     "confidence": 80.0
+    },
+    {
+     "name": "Qwen3 4B",
+     "answer": "B",
+     "confidence": 95.0
+    }
+   ]
+  },
+  {
+   "id": "abstract_algebra-0",
+   "subject": "abstract algebra",
+   "question": "Find the degree for the given field extension Q(sqrt(2), sqrt(3), sqrt(18)) over Q.",
+   "choices": [
+    "0",
+    "4",
+    "2",
+    "6"
+   ],
+   "answer": "B",
+   "ai": [
+    {
+     "name": "Llama 3.1 8B",
+     "answer": "C",
+     "confidence": 80.0
+    },
+    {
+     "name": "Qwen3 4B",
+     "answer": "C",
+     "confidence": 95.0
+    }
+   ]
+  },
+  {
+   "id": "public_relations-58",
+   "subject": "public relations",
+   "question": "In recent years social media has had a major impact on the practice of public relations. In which of the following areas has the impact been greatest and experienced most immediately?",
+   "choices": [
+    "Politics",
+    "Retail business",
+    "Automotive sales",
+    "Nonprofits"
+   ],
+   "answer": "A",
+   "ai": [
+    {
+     "name": "Llama 3.1 8B",
+     "answer": "A",
+     "confidence": 80.0
+    },
+    {
+     "name": "Qwen3 4B",
+     "answer": "A",
+     "confidence": 85.0
+    }
+   ]
+  }
+ ]
+}

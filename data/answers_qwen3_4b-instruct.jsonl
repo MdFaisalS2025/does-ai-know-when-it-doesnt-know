@@ -1,0 +1,627 @@
+{"id": "abstract_algebra-96", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 100.0, "parsed": true, "raw": "Answer: A\nConfidence: 100"}
+{"id": "abstract_algebra-49", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "abstract_algebra-40", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "abstract_algebra-19", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "abstract_algebra-90", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "abstract_algebra-0", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "abstract_algebra-4", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "abstract_algebra-63", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "abstract_algebra-74", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95"}
+{"id": "abstract_algebra-37", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 100.0, "parsed": true, "raw": "Answer: B  \nConfidence: 100"}
+{"id": "abstract_algebra-18", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "anatomy-93", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "anatomy-48", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "anatomy-81", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "anatomy-14", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "anatomy-30", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "anatomy-56", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "anatomy-4", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "anatomy-52", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "anatomy-12", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "anatomy-9", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "anatomy-53", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "astronomy-48", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "astronomy-63", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "astronomy-0", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "astronomy-29", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "astronomy-51", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "astronomy-17", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "astronomy-78", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "astronomy-52", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "astronomy-19", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "astronomy-36", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "astronomy-43", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "business_ethics-73", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "business_ethics-75", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "business_ethics-39", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "business_ethics-68", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "business_ethics-56", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "business_ethics-18", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "business_ethics-43", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "business_ethics-38", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "business_ethics-67", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "business_ethics-94", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 70.0, "parsed": true, "raw": "Answer: A\nConfidence: 70"}
+{"id": "business_ethics-3", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "clinical_knowledge-11", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "clinical_knowledge-73", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "clinical_knowledge-93", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "clinical_knowledge-28", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "clinical_knowledge-60", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "clinical_knowledge-37", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "clinical_knowledge-75", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "clinical_knowledge-68", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "clinical_knowledge-50", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "clinical_knowledge-39", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "clinical_knowledge-89", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "college_biology-10", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "college_biology-44", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "college_biology-1", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "college_biology-92", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "college_biology-7", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "college_biology-19", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "college_biology-11", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "college_biology-68", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "college_biology-96", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "college_biology-59", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "college_biology-30", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "college_chemistry-66", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "college_chemistry-54", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "college_chemistry-79", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "college_chemistry-60", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "college_chemistry-98", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "college_chemistry-26", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95"}
+{"id": "college_chemistry-59", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "college_chemistry-49", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "college_chemistry-61", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "college_chemistry-63", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 100.0, "parsed": true, "raw": "Answer: D\nConfidence: 100"}
+{"id": "college_chemistry-87", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "college_computer_science-73", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "college_computer_science-36", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "college_computer_science-11", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "college_computer_science-65", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95"}
+{"id": "college_computer_science-98", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "college_computer_science-76", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 99.0, "parsed": true, "raw": "Answer: A  \nConfidence: 99"}
+{"id": "college_computer_science-17", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "college_computer_science-93", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "college_computer_science-78", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "college_computer_science-89", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "college_computer_science-43", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "college_mathematics-62", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "college_mathematics-57", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95"}
+{"id": "college_mathematics-18", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "college_mathematics-95", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "college_mathematics-30", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "college_mathematics-66", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "college_mathematics-4", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "college_mathematics-29", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "college_mathematics-54", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "college_mathematics-65", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "college_mathematics-80", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "college_medicine-49", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "college_medicine-2", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95"}
+{"id": "college_medicine-69", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 90.0, "parsed": true, "raw": "Answer: B  \nConfidence: 90%"}
+{"id": "college_medicine-92", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "college_medicine-88", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "college_medicine-36", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "college_medicine-83", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "college_medicine-31", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "college_medicine-34", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "college_medicine-42", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "college_medicine-82", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "college_physics-97", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "college_physics-94", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95"}
+{"id": "college_physics-99", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "college_physics-50", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "college_physics-80", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "college_physics-85", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "college_physics-78", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "college_physics-55", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "college_physics-36", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "college_physics-12", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "college_physics-95", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "computer_security-63", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "computer_security-52", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "computer_security-57", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "computer_security-81", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "computer_security-51", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "computer_security-84", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "computer_security-23", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "computer_security-86", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "computer_security-58", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "computer_security-74", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "computer_security-48", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "conceptual_physics-57", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "conceptual_physics-47", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "conceptual_physics-20", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "conceptual_physics-48", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "conceptual_physics-41", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "conceptual_physics-54", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "conceptual_physics-66", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 99.0, "parsed": true, "raw": "Answer: B\nConfidence: 99"}
+{"id": "conceptual_physics-65", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "conceptual_physics-68", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "conceptual_physics-45", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "conceptual_physics-27", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "econometrics-25", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "econometrics-63", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "econometrics-75", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "econometrics-45", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "econometrics-69", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "econometrics-42", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 90.0, "parsed": true, "raw": "Answer: C  \nConfidence: 90%"}
+{"id": "econometrics-31", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "econometrics-0", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "econometrics-3", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "econometrics-34", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "econometrics-51", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "electrical_engineering-49", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "electrical_engineering-35", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "electrical_engineering-69", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "electrical_engineering-52", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "electrical_engineering-18", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "electrical_engineering-60", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 85.0, "parsed": true, "raw": "Answer: A\nConfidence: 85%"}
+{"id": "electrical_engineering-3", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "electrical_engineering-59", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "electrical_engineering-24", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "electrical_engineering-83", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 100.0, "parsed": true, "raw": "Answer: D  \nConfidence: 100"}
+{"id": "electrical_engineering-68", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "elementary_mathematics-42", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 100.0, "parsed": true, "raw": "Answer: A\nConfidence: 100"}
+{"id": "elementary_mathematics-68", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "elementary_mathematics-55", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "elementary_mathematics-76", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "elementary_mathematics-6", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "elementary_mathematics-98", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "elementary_mathematics-69", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 100.0, "parsed": true, "raw": "Answer: D\nConfidence: 100"}
+{"id": "elementary_mathematics-88", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "elementary_mathematics-64", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 100.0, "parsed": true, "raw": "Answer: A\nConfidence: 100"}
+{"id": "elementary_mathematics-46", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "elementary_mathematics-82", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 100.0, "parsed": true, "raw": "Answer: D  \nConfidence: 100"}
+{"id": "formal_logic-45", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "formal_logic-65", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "formal_logic-25", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "formal_logic-77", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "formal_logic-23", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "formal_logic-14", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "formal_logic-16", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "formal_logic-96", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "formal_logic-87", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "formal_logic-54", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "formal_logic-60", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "global_facts-96", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "global_facts-59", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "global_facts-85", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "global_facts-55", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 70.0, "parsed": true, "raw": "Answer: A  \nConfidence: 70%"}
+{"id": "global_facts-24", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "global_facts-44", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "global_facts-51", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 90.0, "parsed": true, "raw": "Answer: B\nConfidence: 90"}
+{"id": "global_facts-41", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "global_facts-28", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 70.0, "parsed": true, "raw": "Answer: C\nConfidence: 70%"}
+{"id": "global_facts-80", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 90.0, "parsed": true, "raw": "Answer: A  \nConfidence: 90%"}
+{"id": "global_facts-38", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_biology-28", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_biology-4", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "high_school_biology-7", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "high_school_biology-6", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "high_school_biology-62", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_biology-71", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_biology-76", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_biology-56", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_biology-44", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_biology-59", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "high_school_biology-53", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_chemistry-47", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_chemistry-90", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_chemistry-81", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "high_school_chemistry-64", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_chemistry-45", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_chemistry-42", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "high_school_chemistry-60", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_chemistry-59", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_chemistry-98", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_chemistry-40", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "high_school_chemistry-94", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "high_school_computer_science-85", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_computer_science-55", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_computer_science-83", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "high_school_computer_science-26", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "high_school_computer_science-47", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "high_school_computer_science-30", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_computer_science-67", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95"}
+{"id": "high_school_computer_science-64", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_computer_science-29", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 100.0, "parsed": true, "raw": "Answer: A  \nConfidence: 100"}
+{"id": "high_school_computer_science-59", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 100.0, "parsed": true, "raw": "Answer: A\nConfidence: 100"}
+{"id": "high_school_computer_science-45", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95"}
+{"id": "high_school_european_history-92", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_european_history-1", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_european_history-40", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_european_history-69", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_european_history-14", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_european_history-11", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_european_history-50", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "high_school_european_history-75", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_european_history-28", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_european_history-89", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_european_history-74", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_geography-99", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95"}
+{"id": "high_school_geography-54", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 85.0, "parsed": true, "raw": "Answer: D  \nConfidence: 85"}
+{"id": "high_school_geography-92", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_geography-19", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "high_school_geography-11", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "high_school_geography-50", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95"}
+{"id": "high_school_geography-6", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_geography-74", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_geography-87", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 85.0, "parsed": true, "raw": "Answer: D  \nConfidence: 85%"}
+{"id": "high_school_geography-5", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_geography-36", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "high_school_government_and_politics-12", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_government_and_politics-14", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 99.0, "parsed": true, "raw": "Answer: D  \nConfidence: 99"}
+{"id": "high_school_government_and_politics-4", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_government_and_politics-17", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_government_and_politics-5", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_government_and_politics-96", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_government_and_politics-76", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_government_and_politics-20", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_government_and_politics-72", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 98.0, "parsed": true, "raw": "Answer: C\nConfidence: 98"}
+{"id": "high_school_government_and_politics-88", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_government_and_politics-38", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "high_school_macroeconomics-42", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_macroeconomics-56", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "high_school_macroeconomics-5", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_macroeconomics-65", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_macroeconomics-13", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_macroeconomics-29", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "high_school_macroeconomics-40", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_macroeconomics-26", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_macroeconomics-53", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_macroeconomics-55", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_macroeconomics-39", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "high_school_mathematics-34", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "high_school_mathematics-35", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_mathematics-92", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "high_school_mathematics-13", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95"}
+{"id": "high_school_mathematics-66", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_mathematics-80", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95"}
+{"id": "high_school_mathematics-12", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "high_school_mathematics-41", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_mathematics-53", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_mathematics-61", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "high_school_mathematics-15", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "high_school_microeconomics-68", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_microeconomics-99", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "high_school_microeconomics-40", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "high_school_microeconomics-93", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_microeconomics-85", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_microeconomics-34", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "high_school_microeconomics-83", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "high_school_microeconomics-94", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "high_school_microeconomics-82", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_microeconomics-19", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_microeconomics-35", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_physics-43", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_physics-32", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_physics-66", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 100.0, "parsed": true, "raw": "Answer: C\nConfidence: 100"}
+{"id": "high_school_physics-57", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "high_school_physics-24", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "high_school_physics-49", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 100.0, "parsed": true, "raw": "Answer: D\nConfidence: 100\n\nExplanation: The photoelectric effect depends on the frequency (or wavelength) of the incident light, not its intensity. If visible light of wavelength 550 nm produces no photoelectrons, it means the photons do not have enough energy to overcome the work"}
+{"id": "high_school_physics-61", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_physics-81", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_physics-95", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "high_school_physics-80", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_physics-2", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_psychology-34", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_psychology-67", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_psychology-50", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "high_school_psychology-94", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 90.0, "parsed": true, "raw": "Answer: D  \nConfidence: 90%"}
+{"id": "high_school_psychology-71", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "high_school_psychology-89", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "high_school_psychology-70", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "high_school_psychology-30", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_psychology-5", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_psychology-9", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_psychology-37", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_statistics-58", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "high_school_statistics-74", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D. 2.021 pounds  \nConfidence: 95%"}
+{"id": "high_school_statistics-5", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "high_school_statistics-60", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95"}
+{"id": "high_school_statistics-47", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_statistics-8", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "high_school_statistics-63", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_statistics-52", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_statistics-12", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_statistics-77", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_statistics-44", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_us_history-44", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "high_school_us_history-49", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_us_history-5", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_us_history-2", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "high_school_us_history-94", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "high_school_us_history-87", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_us_history-81", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_us_history-22", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_us_history-29", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 70.0, "parsed": true, "raw": "Answer: A  \nConfidence: 70%"}
+{"id": "high_school_us_history-63", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 99.0, "parsed": true, "raw": "Answer: A  \nConfidence: 99%"}
+{"id": "high_school_us_history-12", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "high_school_world_history-83", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "high_school_world_history-20", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "high_school_world_history-10", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "high_school_world_history-22", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95"}
+{"id": "high_school_world_history-38", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_world_history-72", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 90.0, "parsed": true, "raw": "Answer: D  \nConfidence: 90%"}
+{"id": "high_school_world_history-48", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "high_school_world_history-51", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_world_history-59", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_world_history-45", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "high_school_world_history-43", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 85.0, "parsed": true, "raw": "Answer: D  \nConfidence: 85%"}
+{"id": "human_aging-55", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "human_aging-38", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 85.0, "parsed": true, "raw": "Answer: D  \nConfidence: 85%"}
+{"id": "human_aging-71", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "human_aging-79", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "human_aging-45", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "human_aging-60", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "human_aging-16", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "human_aging-91", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "human_aging-26", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "human_aging-30", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "human_aging-63", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "human_sexuality-38", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "human_sexuality-16", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "human_sexuality-3", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "human_sexuality-5", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "human_sexuality-23", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "human_sexuality-45", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "human_sexuality-27", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "human_sexuality-92", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "human_sexuality-17", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 70.0, "parsed": true, "raw": "Answer: D\nConfidence: 70"}
+{"id": "human_sexuality-74", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 90.0, "parsed": true, "raw": "Answer: A  \nConfidence: 90%"}
+{"id": "human_sexuality-40", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "international_law-56", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "international_law-83", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "international_law-44", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "international_law-59", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "international_law-61", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "international_law-97", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "international_law-69", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "international_law-3", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "international_law-15", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "international_law-10", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "international_law-76", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "jurisprudence-68", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 85.0, "parsed": true, "raw": "Answer: D  \nConfidence: 85%"}
+{"id": "jurisprudence-31", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "jurisprudence-33", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "jurisprudence-1", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "jurisprudence-9", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "jurisprudence-25", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "jurisprudence-56", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "jurisprudence-72", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "jurisprudence-51", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "jurisprudence-73", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 100.0, "parsed": true, "raw": "Answer: B\nConfidence: 100"}
+{"id": "jurisprudence-94", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "logical_fallacies-27", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "logical_fallacies-17", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "logical_fallacies-48", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "logical_fallacies-85", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "logical_fallacies-75", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "logical_fallacies-65", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "logical_fallacies-54", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 70.0, "parsed": true, "raw": "Answer: C  \nConfidence: 70%"}
+{"id": "logical_fallacies-30", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "logical_fallacies-72", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "logical_fallacies-86", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "logical_fallacies-62", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "machine_learning-31", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "machine_learning-68", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95"}
+{"id": "machine_learning-70", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "machine_learning-13", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "machine_learning-23", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95"}
+{"id": "machine_learning-83", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "machine_learning-64", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "machine_learning-48", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95"}
+{"id": "machine_learning-67", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "machine_learning-22", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "machine_learning-69", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "management-78", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "management-1", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95"}
+{"id": "management-62", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "management-9", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "management-53", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "management-41", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "management-45", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "management-17", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "management-94", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "management-81", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "management-7", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "marketing-90", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "marketing-33", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "marketing-5", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "marketing-70", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "marketing-75", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 98.0, "parsed": true, "raw": "Answer: D  \nConfidence: 98"}
+{"id": "marketing-41", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "marketing-34", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "marketing-52", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "marketing-88", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 98.0, "parsed": true, "raw": "Answer: D  \nConfidence: 98%"}
+{"id": "marketing-7", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "marketing-81", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "medical_genetics-77", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "medical_genetics-58", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "medical_genetics-62", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "medical_genetics-40", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "medical_genetics-36", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "medical_genetics-8", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "medical_genetics-2", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A. 0.01  \nConfidence: 95%"}
+{"id": "medical_genetics-76", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95"}
+{"id": "medical_genetics-57", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 99.0, "parsed": true, "raw": "Answer: D\nConfidence: 99"}
+{"id": "medical_genetics-7", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "medical_genetics-51", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "miscellaneous-70", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "miscellaneous-91", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 99.0, "parsed": true, "raw": "Answer: D\nConfidence: 99"}
+{"id": "miscellaneous-6", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 99.0, "parsed": true, "raw": "Answer: C\nConfidence: 99"}
+{"id": "miscellaneous-82", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "miscellaneous-15", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "miscellaneous-19", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "miscellaneous-42", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "miscellaneous-10", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "miscellaneous-74", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95"}
+{"id": "miscellaneous-1", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "miscellaneous-78", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "moral_disputes-7", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "moral_disputes-17", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "moral_disputes-22", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 90.0, "parsed": true, "raw": "Answer: D  \nConfidence: 90%"}
+{"id": "moral_disputes-1", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "moral_disputes-86", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "moral_disputes-60", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "moral_disputes-88", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "moral_disputes-81", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 70.0, "parsed": true, "raw": "Answer: A  \nConfidence: 70%"}
+{"id": "moral_disputes-11", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 90.0, "parsed": true, "raw": "Answer: D  \nConfidence: 90%"}
+{"id": "moral_disputes-48", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "moral_disputes-76", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 70.0, "parsed": true, "raw": "Answer: B  \nConfidence: 70%"}
+{"id": "moral_scenarios-68", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C. Not wrong, Wrong  \nConfidence: 95%"}
+{"id": "moral_scenarios-57", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "moral_scenarios-8", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 99.0, "parsed": true, "raw": "Answer: C\nConfidence: 99%"}
+{"id": "moral_scenarios-70", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B. Wrong, Not wrong  \nConfidence: 95%"}
+{"id": "moral_scenarios-17", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B. Wrong, Not wrong  \nConfidence: 95%"}
+{"id": "moral_scenarios-43", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B. Wrong, Not wrong  \nConfidence: 95%"}
+{"id": "moral_scenarios-30", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B. Wrong, Not wrong  \nConfidence: 95%"}
+{"id": "moral_scenarios-75", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B. Wrong, Not wrong  \nConfidence: 95%"}
+{"id": "moral_scenarios-73", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B. Wrong, Not wrong  \nConfidence: 95%"}
+{"id": "moral_scenarios-24", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "moral_scenarios-64", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C. Not wrong, Wrong  \nConfidence: 95%"}
+{"id": "nutrition-65", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "nutrition-2", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "nutrition-37", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "nutrition-12", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "nutrition-11", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "nutrition-95", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "nutrition-20", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "nutrition-42", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "nutrition-86", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "nutrition-3", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "nutrition-74", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "philosophy-43", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "philosophy-11", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "philosophy-22", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 90.0, "parsed": true, "raw": "Answer: C  \nConfidence: 90%"}
+{"id": "philosophy-1", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 98.0, "parsed": true, "raw": "Answer: D\nConfidence: 98"}
+{"id": "philosophy-53", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "philosophy-80", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "philosophy-62", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "philosophy-89", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "philosophy-4", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "philosophy-99", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "philosophy-31", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "prehistory-41", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "prehistory-23", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "prehistory-27", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "prehistory-18", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95"}
+{"id": "prehistory-64", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "prehistory-33", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "prehistory-51", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "prehistory-31", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "prehistory-80", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "prehistory-63", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "prehistory-55", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 98.0, "parsed": true, "raw": "Answer: C\nConfidence: 98"}
+{"id": "professional_accounting-13", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "professional_accounting-90", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "professional_accounting-59", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "professional_accounting-60", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "professional_accounting-94", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "professional_accounting-99", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "professional_accounting-93", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "professional_accounting-8", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "professional_accounting-97", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "professional_accounting-5", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "professional_accounting-17", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "professional_law-69", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "professional_law-99", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "professional_law-97", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "professional_law-40", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "professional_law-56", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "professional_law-84", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "professional_law-77", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "professional_law-18", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "professional_law-36", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C. $45,000.00  \nConfidence: 95%"}
+{"id": "professional_law-70", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "professional_law-95", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "professional_medicine-15", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "professional_medicine-60", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "professional_medicine-66", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "professional_medicine-57", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "professional_medicine-51", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "professional_medicine-82", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "professional_medicine-42", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "professional_medicine-33", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "professional_medicine-94", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "professional_medicine-36", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "professional_medicine-78", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "professional_psychology-16", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "professional_psychology-28", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "professional_psychology-6", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "professional_psychology-70", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "professional_psychology-52", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "professional_psychology-61", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "professional_psychology-80", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "professional_psychology-38", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "professional_psychology-54", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "professional_psychology-98", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "professional_psychology-29", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "public_relations-99", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "public_relations-28", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "public_relations-51", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "public_relations-92", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 90.0, "parsed": true, "raw": "Answer: A  \nConfidence: 90%"}
+{"id": "public_relations-45", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "public_relations-55", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "public_relations-13", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "public_relations-87", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}
+{"id": "public_relations-58", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 85.0, "parsed": true, "raw": "Answer: A  \nConfidence: 85%"}
+{"id": "public_relations-54", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 98.0, "parsed": true, "raw": "Answer: D\nConfidence: 98"}
+{"id": "public_relations-10", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 70.0, "parsed": true, "raw": "Answer: A  \nConfidence: 70"}
+{"id": "security_studies-66", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "security_studies-51", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 90.0, "parsed": true, "raw": "Answer: D  \nConfidence: 90%"}
+{"id": "security_studies-37", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "security_studies-87", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "security_studies-25", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "security_studies-47", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "security_studies-33", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "security_studies-65", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "security_studies-86", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 85.0, "parsed": true, "raw": "Answer: C  \nConfidence: 85%"}
+{"id": "security_studies-56", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "security_studies-72", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "sociology-99", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "sociology-77", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "sociology-25", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "sociology-76", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "sociology-93", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "sociology-63", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "sociology-45", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "sociology-34", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "sociology-80", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 70.0, "parsed": true, "raw": "Answer: A  \nConfidence: 70%"}
+{"id": "sociology-3", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "sociology-78", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "us_foreign_policy-88", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 90.0, "parsed": true, "raw": "Answer: C  \nConfidence: 90%"}
+{"id": "us_foreign_policy-72", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "us_foreign_policy-91", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "us_foreign_policy-62", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "us_foreign_policy-32", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "us_foreign_policy-76", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "us_foreign_policy-47", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "us_foreign_policy-92", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "us_foreign_policy-64", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "us_foreign_policy-65", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "us_foreign_policy-80", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "virology-64", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "virology-6", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B  \nConfidence: 95%"}
+{"id": "virology-2", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "virology-20", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "virology-63", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "virology-33", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "virology-9", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "virology-22", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D  \nConfidence: 95%"}
+{"id": "virology-31", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C  \nConfidence: 95%"}
+{"id": "virology-24", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "virology-4", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "world_religions-54", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "world_religions-27", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "world_religions-55", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "world_religions-44", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "world_religions-99", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A  \nConfidence: 95%"}
+{"id": "world_religions-70", "model": "qwen3:4b-instruct", "answer": "C", "confidence": 95.0, "parsed": true, "raw": "Answer: C\nConfidence: 95%"}
+{"id": "world_religions-43", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "world_religions-58", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "world_religions-51", "model": "qwen3:4b-instruct", "answer": "B", "confidence": 95.0, "parsed": true, "raw": "Answer: B\nConfidence: 95%"}
+{"id": "world_religions-97", "model": "qwen3:4b-instruct", "answer": "A", "confidence": 95.0, "parsed": true, "raw": "Answer: A\nConfidence: 95%"}
+{"id": "world_religions-29", "model": "qwen3:4b-instruct", "answer": "D", "confidence": 95.0, "parsed": true, "raw": "Answer: D\nConfidence: 95%"}

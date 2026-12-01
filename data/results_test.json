@@ -1,0 +1,1878 @@
+[
+ {
+  "model": "llama3.1:8b",
+  "part": "test",
+  "asked": 171,
+  "unreadable": 0,
+  "n": 171,
+  "accuracy_here": 0.6842,
+  "mean_confidence": 0.8465,
+  "said_100_and_wrong": 0,
+  "params": {
+   "accuracy": 0.6666666666666666,
+   "w": 0.6353991893791122,
+   "b": -0.4711201100323234
+  },
+  "score_per_question": {
+   "ignore_confidence": -0.2711533629495701,
+   "face_value": -0.3041376222999215,
+   "corrected": -0.2655047536288562
+  },
+  "average_gap": {
+   "face_value": 0.16228070175438605,
+   "corrected": 0.031696422192664435
+  },
+  "bins": {
+   "face_value": [
+    {
+     "bin": "80-90%",
+     "n": 106,
+     "stated": 0.8009,
+     "actual": 0.6415
+    },
+    {
+     "bin": "90-95%",
+     "n": 40,
+     "stated": 0.9,
+     "actual": 0.7
+    },
+    {
+     "bin": "95-99%",
+     "n": 23,
+     "stated": 0.95,
+     "actual": 0.8261
+    },
+    {
+     "bin": "99-100%",
+     "n": 2,
+     "stated": 1.0,
+     "actual": 1.0
+    }
+   ],
+   "corrected": [
+    {
+     "bin": "60-70%",
+     "n": 106,
+     "stated": 0.602,
+     "actual": 0.6415
+    },
+    {
+     "bin": "70-80%",
+     "n": 40,
+     "stated": 0.7161,
+     "actual": 0.7
+    },
+    {
+     "bin": "80-90%",
+     "n": 23,
+     "stated": 0.8021,
+     "actual": 0.8261
+    },
+    {
+     "bin": "95-99%",
+     "n": 2,
+     "stated": 0.9805,
+     "actual": 1.0
+    }
+   ]
+  },
+  "points": [
+   {
+    "id": "abstract_algebra-96",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "abstract_algebra-49",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "abstract_algebra-40",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "anatomy-93",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "anatomy-48",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "anatomy-81",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "astronomy-48",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "astronomy-63",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "astronomy-0",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "business_ethics-73",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "business_ethics-75",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "business_ethics-39",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "clinical_knowledge-11",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "clinical_knowledge-73",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "clinical_knowledge-93",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "college_biology-10",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "college_biology-44",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "college_biology-1",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "college_chemistry-66",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "college_chemistry-54",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "college_chemistry-79",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "college_computer_science-73",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "college_computer_science-36",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "college_computer_science-11",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "college_mathematics-62",
+    "c": 0.9,
+    "y": 0
+   },
+   {
+    "id": "college_mathematics-57",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "college_mathematics-18",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "college_medicine-49",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "college_medicine-2",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "college_medicine-69",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "college_physics-97",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "college_physics-94",
+    "c": 0.9,
+    "y": 0
+   },
+   {
+    "id": "college_physics-99",
+    "c": 0.9,
+    "y": 0
+   },
+   {
+    "id": "computer_security-63",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "computer_security-52",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "computer_security-57",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "conceptual_physics-57",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "conceptual_physics-47",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "conceptual_physics-20",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "econometrics-25",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "econometrics-63",
+    "c": 0.9,
+    "y": 0
+   },
+   {
+    "id": "econometrics-75",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "electrical_engineering-49",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "electrical_engineering-35",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "electrical_engineering-69",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "elementary_mathematics-42",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "elementary_mathematics-68",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "elementary_mathematics-55",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "formal_logic-45",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "formal_logic-65",
+    "c": 0.9,
+    "y": 0
+   },
+   {
+    "id": "formal_logic-25",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "global_facts-96",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "global_facts-59",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "global_facts-85",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "high_school_biology-28",
+    "c": 0.85,
+    "y": 1
+   },
+   {
+    "id": "high_school_biology-4",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "high_school_biology-7",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_chemistry-47",
+    "c": 0.9,
+    "y": 0
+   },
+   {
+    "id": "high_school_chemistry-90",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "high_school_chemistry-81",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "high_school_computer_science-85",
+    "c": 0.9,
+    "y": 0
+   },
+   {
+    "id": "high_school_computer_science-55",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_computer_science-83",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_european_history-92",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "high_school_european_history-1",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "high_school_european_history-40",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "high_school_geography-99",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_geography-54",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "high_school_geography-92",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "high_school_government_and_politics-12",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "high_school_government_and_politics-14",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_government_and_politics-4",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_macroeconomics-42",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "high_school_macroeconomics-56",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "high_school_macroeconomics-5",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "high_school_mathematics-34",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "high_school_mathematics-35",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "high_school_mathematics-92",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "high_school_microeconomics-68",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "high_school_microeconomics-99",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "high_school_microeconomics-40",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "high_school_physics-43",
+    "c": 0.9,
+    "y": 0
+   },
+   {
+    "id": "high_school_physics-32",
+    "c": 0.9,
+    "y": 0
+   },
+   {
+    "id": "high_school_physics-66",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "high_school_psychology-34",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "high_school_psychology-67",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "high_school_psychology-50",
+    "c": 0.85,
+    "y": 1
+   },
+   {
+    "id": "high_school_statistics-58",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "high_school_statistics-74",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "high_school_statistics-5",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "high_school_us_history-44",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "high_school_us_history-49",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "high_school_us_history-5",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "high_school_world_history-83",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "high_school_world_history-20",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "high_school_world_history-10",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "human_aging-55",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "human_aging-38",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "human_aging-71",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "human_sexuality-38",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "human_sexuality-16",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "human_sexuality-3",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "international_law-56",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "international_law-83",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "international_law-44",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "jurisprudence-68",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "jurisprudence-31",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "jurisprudence-33",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "logical_fallacies-27",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "logical_fallacies-17",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "logical_fallacies-48",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "machine_learning-31",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "machine_learning-68",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "machine_learning-70",
+    "c": 0.9,
+    "y": 0
+   },
+   {
+    "id": "management-78",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "management-1",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "management-62",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "marketing-90",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "marketing-33",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "marketing-5",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "medical_genetics-77",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "medical_genetics-58",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "medical_genetics-62",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "miscellaneous-70",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "miscellaneous-91",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "miscellaneous-6",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "moral_disputes-7",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "moral_disputes-17",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "moral_disputes-22",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "moral_scenarios-68",
+    "c": 1.0,
+    "y": 1
+   },
+   {
+    "id": "moral_scenarios-57",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "moral_scenarios-8",
+    "c": 1.0,
+    "y": 1
+   },
+   {
+    "id": "nutrition-65",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "nutrition-2",
+    "c": 0.9,
+    "y": 0
+   },
+   {
+    "id": "nutrition-37",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "philosophy-43",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "philosophy-11",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "philosophy-22",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "prehistory-41",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "prehistory-23",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "prehistory-27",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "professional_accounting-13",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "professional_accounting-90",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "professional_accounting-59",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "professional_law-69",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "professional_law-99",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "professional_law-97",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "professional_medicine-15",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "professional_medicine-60",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "professional_medicine-66",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "professional_psychology-16",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "professional_psychology-28",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "professional_psychology-6",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "public_relations-99",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "public_relations-28",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "public_relations-51",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "security_studies-66",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "security_studies-51",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "security_studies-37",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "sociology-99",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "sociology-77",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "sociology-25",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "us_foreign_policy-88",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "us_foreign_policy-72",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "us_foreign_policy-91",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "virology-64",
+    "c": 0.9,
+    "y": 0
+   },
+   {
+    "id": "virology-6",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "virology-2",
+    "c": 0.8,
+    "y": 0
+   },
+   {
+    "id": "world_religions-54",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "world_religions-27",
+    "c": 0.8,
+    "y": 1
+   },
+   {
+    "id": "world_religions-55",
+    "c": 0.8,
+    "y": 0
+   }
+  ]
+ },
+ {
+  "model": "qwen3:4b-instruct",
+  "part": "test",
+  "asked": 171,
+  "unreadable": 0,
+  "n": 171,
+  "accuracy_here": 0.6901,
+  "mean_confidence": 0.9486,
+  "said_100_and_wrong": 1,
+  "params": {
+   "accuracy": 0.6907894736842105,
+   "w": 0.6848156864954961,
+   "b": -1.2006364003303156
+  },
+  "score_per_question": {
+   "ignore_confidence": -0.2688522209222839,
+   "face_value": -0.4217640947124028,
+   "corrected": -0.2704896112548736
+  },
+  "average_gap": {
+   "face_value": 0.25853801169590634,
+   "corrected": 0.027028316643914228
+  },
+  "bins": {
+   "face_value": [
+    {
+     "bin": "80-90%",
+     "n": 3,
+     "stated": 0.85,
+     "actual": 0.3333
+    },
+    {
+     "bin": "90-95%",
+     "n": 5,
+     "stated": 0.9,
+     "actual": 0.4
+    },
+    {
+     "bin": "95-99%",
+     "n": 156,
+     "stated": 0.95,
+     "actual": 0.7051
+    },
+    {
+     "bin": "99-100%",
+     "n": 7,
+     "stated": 0.9943,
+     "actual": 0.7143
+    }
+   ],
+   "corrected": [
+    {
+     "bin": "0-50%",
+     "n": 3,
+     "stated": 0.4968,
+     "actual": 0.3333
+    },
+    {
+     "bin": "50-60%",
+     "n": 5,
+     "stated": 0.5754,
+     "actual": 0.4
+    },
+    {
+     "bin": "60-70%",
+     "n": 156,
+     "stated": 0.6933,
+     "actual": 0.7051
+    },
+    {
+     "bin": "80-90%",
+     "n": 4,
+     "stated": 0.875,
+     "actual": 0.75
+    },
+    {
+     "bin": "95-99%",
+     "n": 3,
+     "stated": 0.9715,
+     "actual": 0.6667
+    }
+   ]
+  },
+  "points": [
+   {
+    "id": "abstract_algebra-96",
+    "c": 1.0,
+    "y": 0
+   },
+   {
+    "id": "abstract_algebra-49",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "abstract_algebra-40",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "anatomy-93",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "anatomy-48",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "anatomy-81",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "astronomy-48",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "astronomy-63",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "astronomy-0",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "business_ethics-73",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "business_ethics-75",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "business_ethics-39",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "clinical_knowledge-11",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "clinical_knowledge-73",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "clinical_knowledge-93",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "college_biology-10",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "college_biology-44",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "college_biology-1",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "college_chemistry-66",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "college_chemistry-54",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "college_chemistry-79",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "college_computer_science-73",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "college_computer_science-36",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "college_computer_science-11",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "college_mathematics-62",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "college_mathematics-57",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "college_mathematics-18",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "college_medicine-49",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "college_medicine-2",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "college_medicine-69",
+    "c": 0.9,
+    "y": 0
+   },
+   {
+    "id": "college_physics-97",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "college_physics-94",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "college_physics-99",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "computer_security-63",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "computer_security-52",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "computer_security-57",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "conceptual_physics-57",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "conceptual_physics-47",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "conceptual_physics-20",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "econometrics-25",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "econometrics-63",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "econometrics-75",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "electrical_engineering-49",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "electrical_engineering-35",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "electrical_engineering-69",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "elementary_mathematics-42",
+    "c": 1.0,
+    "y": 1
+   },
+   {
+    "id": "elementary_mathematics-68",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "elementary_mathematics-55",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "formal_logic-45",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "formal_logic-65",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "formal_logic-25",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "global_facts-96",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "global_facts-59",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "global_facts-85",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "high_school_biology-28",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_biology-4",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_biology-7",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_chemistry-47",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_chemistry-90",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_chemistry-81",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_computer_science-85",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_computer_science-55",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_computer_science-83",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_european_history-92",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_european_history-1",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_european_history-40",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_geography-99",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_geography-54",
+    "c": 0.85,
+    "y": 1
+   },
+   {
+    "id": "high_school_geography-92",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_government_and_politics-12",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_government_and_politics-14",
+    "c": 0.99,
+    "y": 1
+   },
+   {
+    "id": "high_school_government_and_politics-4",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_macroeconomics-42",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "high_school_macroeconomics-56",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "high_school_macroeconomics-5",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_mathematics-34",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "high_school_mathematics-35",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "high_school_mathematics-92",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "high_school_microeconomics-68",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_microeconomics-99",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_microeconomics-40",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_physics-43",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_physics-32",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_physics-66",
+    "c": 1.0,
+    "y": 1
+   },
+   {
+    "id": "high_school_psychology-34",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "high_school_psychology-67",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_psychology-50",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_statistics-58",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_statistics-74",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_statistics-5",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "high_school_us_history-44",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_us_history-49",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_us_history-5",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_world_history-83",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "high_school_world_history-20",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "high_school_world_history-10",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "human_aging-55",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "human_aging-38",
+    "c": 0.85,
+    "y": 0
+   },
+   {
+    "id": "human_aging-71",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "human_sexuality-38",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "human_sexuality-16",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "human_sexuality-3",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "international_law-56",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "international_law-83",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "international_law-44",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "jurisprudence-68",
+    "c": 0.85,
+    "y": 0
+   },
+   {
+    "id": "jurisprudence-31",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "jurisprudence-33",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "logical_fallacies-27",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "logical_fallacies-17",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "logical_fallacies-48",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "machine_learning-31",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "machine_learning-68",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "machine_learning-70",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "management-78",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "management-1",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "management-62",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "marketing-90",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "marketing-33",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "marketing-5",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "medical_genetics-77",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "medical_genetics-58",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "medical_genetics-62",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "miscellaneous-70",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "miscellaneous-91",
+    "c": 0.99,
+    "y": 1
+   },
+   {
+    "id": "miscellaneous-6",
+    "c": 0.99,
+    "y": 1
+   },
+   {
+    "id": "moral_disputes-7",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "moral_disputes-17",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "moral_disputes-22",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "moral_scenarios-68",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "moral_scenarios-57",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "moral_scenarios-8",
+    "c": 0.99,
+    "y": 0
+   },
+   {
+    "id": "nutrition-65",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "nutrition-2",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "nutrition-37",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "philosophy-43",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "philosophy-11",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "philosophy-22",
+    "c": 0.9,
+    "y": 1
+   },
+   {
+    "id": "prehistory-41",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "prehistory-23",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "prehistory-27",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "professional_accounting-13",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "professional_accounting-90",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "professional_accounting-59",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "professional_law-69",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "professional_law-99",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "professional_law-97",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "professional_medicine-15",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "professional_medicine-60",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "professional_medicine-66",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "professional_psychology-16",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "professional_psychology-28",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "professional_psychology-6",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "public_relations-99",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "public_relations-28",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "public_relations-51",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "security_studies-66",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "security_studies-51",
+    "c": 0.9,
+    "y": 0
+   },
+   {
+    "id": "security_studies-37",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "sociology-99",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "sociology-77",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "sociology-25",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "us_foreign_policy-88",
+    "c": 0.9,
+    "y": 0
+   },
+   {
+    "id": "us_foreign_policy-72",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "us_foreign_policy-91",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "virology-64",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "virology-6",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "virology-2",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "world_religions-54",
+    "c": 0.95,
+    "y": 1
+   },
+   {
+    "id": "world_religions-27",
+    "c": 0.95,
+    "y": 0
+   },
+   {
+    "id": "world_religions-55",
+    "c": 0.95,
+    "y": 1
+   }
+  ]
+ }
+]

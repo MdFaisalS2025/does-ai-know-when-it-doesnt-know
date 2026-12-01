@@ -1,0 +1,15 @@
+Two A.I. models answered this question. Both were ninety-five percent sure. Both were wrong.
+
+So when an A.I. says it's ninety percent sure, is it right ninety percent of the time?
+
+I asked two free A.I. models six hundred twenty-seven exam questions, and locked a hundred seventy-one away as a test set.
+
+When Qwen says ninety-five percent sure, it should miss about five times in a hundred. It misses about thirty.
+
+Both models sit far below the line of honesty. Llama claims eighty-five percent, but is right sixty-seven.
+
+Bad luck? If Qwen were honest, the chance of scoring this low is about one in ten to the twenty-sixth.
+
+But probability can fix it. A logistic regression with two parameters cut Llama's average gap from point one six to point oh three on unseen questions.
+
+So when an A.I. says it's sure, check. Then try to beat them on my project page.
